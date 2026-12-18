@@ -1,0 +1,541 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+    color: #212121;
+}
+nav div{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav div>img{
+    height: 100px;
+    width: 150px;
+    margin-left: 2%;
+}
+nav div> input{
+    padding: 10px 250px;
+    border: 2px solid rgb(5, 186, 247);
+    border-radius: 5px;
+    color: rgb(87, 85, 85);
+    outline: none;
+}
+
+.searchbar{
+    position: relative;
+    width: 50%;
+}
+.searchbar i{
+    position: absolute;
+    left: 10px;
+    font-size: 18px;
+    color: grey;
+}
+
+nav div>i{
+    font-size: 25px;
+    margin-right: 30px;
+    color: grey;
+    cursor: pointer;
+}
+nav button{
+    padding:5px 15px;
+    border: none;
+    font-size: 18px;
+    background-color: transparent;
+    cursor: pointer;
+    color: grey;
+    
+}
+.line{
+    height: 300px;
+    border: 1px solid grey;
+
+}
+#category{
+    height: 50px;
+    width: 100%;
+    background-color:rgb(243, 239, 239) ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+#category button:focus{
+    border: 2px solid skyblue;
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+}
+#category button{
+    font-size: 15px;
+    color: rgb(34, 33, 33);
+    border:none;
+    cursor: pointer;
+
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    background: #2874f0;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search {
+    flex: 1;
+    max-width: 600px;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.header-buttons button {
+    background: white;
+    color: #2874f0;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+/* ================= CATEGORY ================= */
+
+.categories {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.categories button {
+    border: none;
+    background: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+.categories button:focus{
+    border-bottom: 2px solid grey;
+}
+
+/* ================= HOME ================= */
+
+.banner {
+    background: white;
+    margin: 15px;
+    padding: 35px;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 35px;
+    color: #2874f0;
+}
+
+.banner p {
+    margin-top: 10px;
+}
+
+/* ================= PRODUCTS ================= */
+
+.products {
+    padding: 20px;
+}
+
+.products h2 {
+    margin-bottom: 20px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+    border-radius: 10px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 15px #ccc;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.rating {
+    color: green;
+    margin: 8px;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.card-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-btn {
+    background: #ff9f00;
+    color: white;
+    border-radius: 10px;
+}
+
+.wishlist-btn {
+    background:#2874f0;
+    color: white;
+    border-radius: 10px;
+}
+
+/* ================= DETAILS ================= */
+
+.details {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 1000px;
+    display: flex;
+    gap: 40px;
+}
+
+.details img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.details-info {
+    padding: 30px;
+}
+
+.details-info h1 {
+    margin-bottom: 15px;
+}
+
+.details-price {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.details button {
+    padding: 15px 30px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* ================= CART / WISHLIST ================= */
+
+.cart-page,
+.wishlist-page,
+.login-page,
+.address-page,
+.checkout-page,
+.success-page {
+    background: white;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+}
+
+.cart-item,
+.wishlist-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item img,
+.wishlist-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.remove-btn {
+    background: #e53935;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.checkout-btn,
+.payment-btn,
+.submit-btn {
+    background: #2874f0;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+
+/* CART TEXT CENTER ALIGNMENT */
+
+.cart-page {
+    text-align: center;
+}
+
+.cart-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cart-item {
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.cart-item h3 {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.cart-item p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+#total {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+.checkout-btn {
+    margin: 25px auto 10px;
+}
+
+
+/* CHECKOUT TEXT CENTER ALIGNMENT */
+
+.checkout-page {
+    text-align: center;
+    line-height: 1.8;
+}
+
+.checkout-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.checkout-page h2 {
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+.checkout-page h3 {
+    margin: 25px 0 15px;
+}
+
+.checkout-page p {
+    text-align: center;
+    margin: 18px 0;
+    line-height: 1.8;
+}
+
+.checkout-page .form {
+    margin-top: 25px;
+}
+
+.checkout-page select {
+    margin: 15px 0;
+}
+
+.payment-btn,
+.checkout-page .submit-btn {
+    margin-top: 30px;
+}
+
+
+
+/* ================= FORM ================= */
+.login-page button, #signupBtn{
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+#signupBtn{
+    padding: 5px 20px;
+    border: none;
+    background-color: #2874f0;
+    color: white;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+
+.login-page button:focus{
+    background-color: green;
+    color: white;
+    font-weight: bold;
+
+}
+.form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.form input,
+.form textarea,
+.form select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+/* ================= SUCCESS ================= */
+
+.success-page {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.success-page h1 {
+    color: green;
+    margin-bottom: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .product-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .details {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details img {
+        width: 100%;
+    }
+
+    .categories {
+        justify-content: flex-start;
+    }
+}
+    .foot{
+    height: 500px;
+    width: 100%;
+    color: white;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.foot ul{
+    list-style: none;
+}
+.foot h5{
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: grey;
+}
+.line2{
+    width:100%;
+    border: 1px solid grey;
+    margin-top:-70px;
+}
+.last-content{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    margin-top: 20px;
+}
+.last-content i{
+    margin-right: 10px;
+}
+
+.home-arrow {
+    background: white;
+    color: #2874f0;
+    border: none;
+    padding: 10px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.home-arrow:hover {
+    background: #f1f3f6;
+}
+
